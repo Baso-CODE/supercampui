@@ -25,6 +25,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import { DOMAIN } from "../../utils/domain";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
+import { jsonLdString } from "../../helper/security/jsonLd";
 
 const HalamanKabPtn = () => {
   // =========================================
@@ -116,7 +117,7 @@ const HalamanKabPtn = () => {
         {/* JSON-LD */}
         {/* ===================================== */}
         <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
+          {jsonLdString(structuredData)}
         </script>
       </Helmet>
       <JumbotronLps />
