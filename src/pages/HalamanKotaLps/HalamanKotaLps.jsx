@@ -28,6 +28,7 @@ import VideoScLps from "../../Components/VideoScLps/VideoScLps";
 import WaktuPelaksanaanSc from "../../Components/WaktuPelaksanaanSc/WaktuPelaksanaanSc";
 import formatNamaWilayah from "../../utils/formatNamaWilayah";
 import "./HalamanKotaLps.css";
+import { DOMAIN } from "../../utils/domain";
 
 const HalamanKotaLps = () => {
   // =========================================
@@ -47,7 +48,7 @@ const HalamanKotaLps = () => {
     .trim()
     .toLowerCase();
 
-  const canonicalUrl = `https://bimbelsupercamp.com/bimbel-privat-supercamp-utbk-snbt/${encodeURIComponent(slugKota)}`;
+  const canonicalUrl = `${DOMAIN}/bimbel-privat-supercamp-utbk-snbt/${encodeURIComponent(slugKota)}`;
 
   // =========================================
   // SEO METADATA
@@ -90,7 +91,7 @@ const HalamanKotaLps = () => {
 
         <meta
           property="og:image"
-          content="https://bimbelsupercamp.com/images/banner.webp"
+          content={`${DOMAIN}/images/banner.webp`}
         />
 
         {/* ===================================== */}
@@ -118,7 +119,7 @@ const HalamanKotaLps = () => {
             isPartOf: {
               "@type": "WebSite",
               name: "Bimbel Supercamp",
-              url: "https://bimbelsupercamp.com/",
+              url: `${DOMAIN}/`,
             },
           })}
         </script>
